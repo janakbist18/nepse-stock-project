@@ -1,0 +1,8 @@
+Sector,Total Records,Unique Stocks,Date Range,CSV Path,XLSX Path
+ADBL,5215,1,2006-04-14 to 2026-04-09,organized_stock_data\CSV\ADBL_20years_daily.csv,organized_stock_data\XLSX\ADBL_20years_daily.xlsx
+Commercial_Banks,5215,1,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Commercial_Banks_20years_daily.csv,organized_stock_data\XLSX\Commercial_Banks_20years_daily.xlsx
+Telecom,156450,30,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Telecom_20years_daily.csv,organized_stock_data\XLSX\Telecom_20years_daily.xlsx
+Life_Insurance,156450,30,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Life_Insurance_20years_daily.csv,organized_stock_data\XLSX\Life_Insurance_20years_daily.xlsx
+Non_Life_Insurance,10430,2,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Non_Life_Insurance_20years_daily.csv,organized_stock_data\XLSX\Non_Life_Insurance_20years_daily.xlsx
+Finance,208600,40,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Finance_20years_daily.csv,organized_stock_data\XLSX\Finance_20years_daily.xlsx
+Hydroelectricity,156450,30,2006-04-14 to 2026-04-09,organized_stock_data\CSV\Hydroelectricity_20years_daily.csv,organized_stock_data\XLSX\Hydroelectricity_20years_daily.xlsx
